@@ -1,0 +1,207 @@
+{
+  "name": "Passage",
+  "seconds": 27,
+  "commission": "BB-0837/2730",
+  "version": "PS 1.0",
+  "files_including_index": 705,
+  "files_total_in_volumes": 705,
+  "bytes": 5868851848,
+  "sha256sums": "995529ba750a81d58aea75729716792d45ee8312f22329f775b74066caf875ef",
+  "parts": [
+    {
+      "name": "PS-01-project.zip",
+      "bytes": 61053013,
+      "files": 57,
+      "sha256": "fa0b9306d7cb2f562685f02f8fd8356d814957215620109fbfde1bab41d12017"
+    },
+    {
+      "name": "PS-02-SH01-F0001-0040.zip",
+      "bytes": 357349928,
+      "files": 40,
+      "sha256": "1a9d49bdb8ada8d040f441a93697b4dcb5f8594fa05b71a4a94393f4b2cdd035",
+      "shot": "SH01",
+      "first": 1,
+      "last": 40
+    },
+    {
+      "name": "PS-03-SH01-F0041-0050.zip",
+      "bytes": 90847066,
+      "files": 10,
+      "sha256": "43e243731afc5306ec04a8c6b9950ef5d632b23a3c8b003828edcb4fc632b5d7",
+      "shot": "SH01",
+      "first": 41,
+      "last": 50
+    },
+    {
+      "name": "PS-04-SH02-F0051-0090.zip",
+      "bytes": 361599249,
+      "files": 40,
+      "sha256": "ed28edda24d5888f90fca37c81421574663fc8ccf8a78fb632ff36a2b9c83428",
+      "shot": "SH02",
+      "first": 51,
+      "last": 90
+    },
+    {
+      "name": "PS-05-SH02-F0091-0099.zip",
+      "bytes": 80298786,
+      "files": 9,
+      "sha256": "4811b32bbf09c3b2db55bec2921980d684d6667a7fc95f905450f0792831de58",
+      "shot": "SH02",
+      "first": 91,
+      "last": 99
+    },
+    {
+      "name": "PS-06-SH03-F0100-0132.zip",
+      "bytes": 282452295,
+      "files": 33,
+      "sha256": "753e323eb98bc14e1f3ffb5eb39367cf4476dc394ebcb4f50df4b97828e21413",
+      "shot": "SH03",
+      "first": 100,
+      "last": 132
+    },
+    {
+      "name": "PS-07-SH04-F0133-0172.zip",
+      "bytes": 356979962,
+      "files": 40,
+      "sha256": "6b19c8f7dd15232555c428eff2cbce60efd901860a06581124b95c43d7587dff",
+      "shot": "SH04",
+      "first": 133,
+      "last": 172
+    },
+    {
+      "name": "PS-08-SH04-F0173-0192.zip",
+      "bytes": 184557934,
+      "files": 20,
+      "sha256": "0b434e4e129ca2c97688b0c7121e57ab43e77ba15404fb603e40c9e073ff9496",
+      "shot": "SH04",
+      "first": 173,
+      "last": 192
+    },
+    {
+      "name": "PS-09-SH05-F0193-0232.zip",
+      "bytes": 375098227,
+      "files": 40,
+      "sha256": "03e50f2bb74e5d46a5429300de3d6aba906927229133f249f2b6a7f666ad8bd5",
+      "shot": "SH05",
+      "first": 193,
+      "last": 232
+    },
+    {
+      "name": "PS-10-SH05-F0233-0272.zip",
+      "bytes": 380135722,
+      "files": 40,
+      "sha256": "6de2578226d637b1ba2bfb1f165596122b4154ed7876793e3c2044d948a8e7dc",
+      "shot": "SH05",
+      "first": 233,
+      "last": 272
+    },
+    {
+      "name": "PS-11-SH05-F0273-0282.zip",
+      "bytes": 95354015,
+      "files": 10,
+      "sha256": "2935f48bda5c049c922ea8f79baa6fa44263f7cd119f9076370c7fe0ed3e2c48",
+      "shot": "SH05",
+      "first": 273,
+      "last": 282
+    },
+    {
+      "name": "PS-12-SH06-F0283-0322.zip",
+      "bytes": 339187032,
+      "files": 40,
+      "sha256": "1b237cdda6ca68606ddc3c4f3ee6419c020ad9c86eb4ba405ab4163f6fabd7f2",
+      "shot": "SH06",
+      "first": 283,
+      "last": 322
+    },
+    {
+      "name": "PS-13-SH06-F0323-0344.zip",
+      "bytes": 188751936,
+      "files": 22,
+      "sha256": "df2c1021c4d2773d40c042811c8e12050b768e6c621ceb75b43a49e6024f1012",
+      "shot": "SH06",
+      "first": 323,
+      "last": 344
+    },
+    {
+      "name": "PS-14-SH07-F0345-0384.zip",
+      "bytes": 347881781,
+      "files": 40,
+      "sha256": "178de24f613f23dbc98ea5af1398083cb39bff93af31497d1b4d5145457244cf",
+      "shot": "SH07",
+      "first": 345,
+      "last": 384
+    },
+    {
+      "name": "PS-15-SH07-F0385-0424.zip",
+      "bytes": 355925169,
+      "files": 40,
+      "sha256": "e9e3aaabb356b0615de751439ea80c6ea7e10fe8f59f2b8adb41982ae64850b2",
+      "shot": "SH07",
+      "first": 385,
+      "last": 424
+    },
+    {
+      "name": "PS-16-SH08-F0425-0464.zip",
+      "bytes": 358466919,
+      "files": 40,
+      "sha256": "0aacb10d040f2e2f0909f9511c2db738e6ef204c1681dabc7339aa28f8f00339",
+      "shot": "SH08",
+      "first": 425,
+      "last": 464
+    },
+    {
+      "name": "PS-17-SH08-F0465-0504.zip",
+      "bytes": 355928997,
+      "files": 40,
+      "sha256": "58f45d80e0a136fb33bf6ac5b94a9e90cc93bb7a7fff2e527e050428d7697a11",
+      "shot": "SH08",
+      "first": 465,
+      "last": 504
+    },
+    {
+      "name": "PS-18-SH08-F0505-0520.zip",
+      "bytes": 140656901,
+      "files": 16,
+      "sha256": "c938f3348f03ff3a837bc9cc78b159fa5ea011e294b4538714a6301a335fce9a",
+      "shot": "SH08",
+      "first": 505,
+      "last": 520
+    },
+    {
+      "name": "PS-19-SH09-F0521-0560.zip",
+      "bytes": 359625790,
+      "files": 40,
+      "sha256": "d62ddfb2021c8318c18566b0768f3cc1ee663eec4469053b706eb304dbe4e571",
+      "shot": "SH09",
+      "first": 521,
+      "last": 560
+    },
+    {
+      "name": "PS-20-SH09-F0561-0588.zip",
+      "bytes": 250886421,
+      "files": 28,
+      "sha256": "89bb17b1f8f33b14a1c5aeaa66def82582f0007d79a3b0d31945d7f4f6d6f131",
+      "shot": "SH09",
+      "first": 561,
+      "last": 588
+    },
+    {
+      "name": "PS-21-SH10-F0589-0628.zip",
+      "bytes": 363227797,
+      "files": 40,
+      "sha256": "053a672b91cb383e8ab606d623604a397d004df6f6c5baff9fa77b1e15c2d0a9",
+      "shot": "SH10",
+      "first": 589,
+      "last": 628
+    },
+    {
+      "name": "PS-22-SH10-F0629-0648.zip",
+      "bytes": 182586908,
+      "files": 20,
+      "sha256": "544d0ff1f6b6cf2fc044a047507f7d939f4ac481b9c6e7d9930f7f17c45a4fb7",
+      "shot": "SH10",
+      "first": 629,
+      "last": 648
+    }
+  ]
+}

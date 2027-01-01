@@ -1,0 +1,122 @@
+[
+  {
+    "frame": 29,
+    "shot": 1,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.021499902173303873,
+    "max_channel_diff_16": 200,
+    "matching_rgb16_values": 3904939,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "d4a3a157ac00c6a72978cf9dbd096cda2407e55aea4e1595d279a35fb1bc7a62",
+    "rgb16_sha256_reopen": "989b3074cf5a1991c2456e8219baa47d448031e5b3e0b8250cf39e8a0fc43ffd",
+    "mae_vs_master_800px": 2.480585185185185
+  },
+  {
+    "frame": 81,
+    "shot": 2,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.021094501213951736,
+    "max_channel_diff_16": 203,
+    "matching_rgb16_values": 3901000,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "a8d0942ad2db284f4366753d1cda8111398184a3c8b589f56e5086a757d8de63",
+    "rgb16_sha256_reopen": "08e089599dbf8f0fb01348c1ae8629db7ad89a13554e172173356f5d93b429c0",
+    "mae_vs_master_800px": 2.464442592592593
+  },
+  {
+    "frame": 118,
+    "shot": 3,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.021750660017453682,
+    "max_channel_diff_16": 225,
+    "matching_rgb16_values": 4035071,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "8666ef476a841ae2e2918d8a18997a0e667a8e2c7c0280fd99cdd5fdce590f91",
+    "rgb16_sha256_reopen": "d59435ebc1aaf833058d1f9d2e7c8a9c1ed0f9f4e5f728825f8c7358e020f12f",
+    "mae_vs_master_800px": 1.8039268518518519
+  },
+  {
+    "frame": 153,
+    "shot": 4,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.0221655615502554,
+    "max_channel_diff_16": 1752,
+    "matching_rgb16_values": 3701771,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "4adac97c31cbdb6b083ccc2034511e6de1f9fa99f39e286fe93c804efc1c9cc8",
+    "rgb16_sha256_reopen": "5b21cf0bae805705a6aafd5a4ea2de77edf616833460037e8e6e3e43e73c00bb",
+    "mae_vs_master_800px": 2.3661861111111113
+  },
+  {
+    "frame": 235,
+    "shot": 5,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.023051877672094923,
+    "max_channel_diff_16": 221,
+    "matching_rgb16_values": 3952021,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "fa22df8218fb14067bf0095b9222068d12d6c6a83d40934db250a1919e510bb6",
+    "rgb16_sha256_reopen": "4e8c4c36a6c2840350482874a529c6d3839d6b5427594bb323d8f35b829cabff",
+    "mae_vs_master_800px": 2.41922962962963
+  },
+  {
+    "frame": 322,
+    "shot": 6,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.021111713458351347,
+    "max_channel_diff_16": 211,
+    "matching_rgb16_values": 4051758,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "0359889a83db99961d884d76f43b51c4fc254413c0d0a4c6a7cb965f469f2224",
+    "rgb16_sha256_reopen": "af517b090b5e5c06d05c4899e4a193ce717e4032b6001bbb5f2af7b14d854753",
+    "mae_vs_master_800px": 2.2642675925925926
+  },
+  {
+    "frame": 384,
+    "shot": 7,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.021034292135033866,
+    "max_channel_diff_16": 217,
+    "matching_rgb16_values": 3910012,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "6edc798933470dbabd79b25489aebc38c8d0ce6d0aef2f3d5b3683dee5f01168",
+    "rgb16_sha256_reopen": "3e6dd5e91858ba82daee417bc5f90942fd38c207768894af181c15744fc91bb7",
+    "mae_vs_master_800px": 2.3872694444444447
+  },
+  {
+    "frame": 483,
+    "shot": 8,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.023037050422531263,
+    "max_channel_diff_16": 2053,
+    "matching_rgb16_values": 3523250,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "839dc37410c19b93c3cf8ff7b863cb3c9330de91ff2b32f7da4f8bf6dfdb8518",
+    "rgb16_sha256_reopen": "bcebbc3da0a29fff9db665b40bc2178ff8dde6d25ac73e7cfc136f7c795ca4c1",
+    "mae_vs_master_800px": 2.4659833333333334
+  },
+  {
+    "frame": 561,
+    "shot": 9,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.02251871967622616,
+    "max_channel_diff_16": 220,
+    "matching_rgb16_values": 3825669,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "dc3080e96c4c4ac28f3bad2e4421f30b6841bfb379eb9b2afbef18491b124f70",
+    "rgb16_sha256_reopen": "e453861533d4ed14256440ad4a7eaa4d3603752fb16127ac0a03fba7dba4737c",
+    "mae_vs_master_800px": 2.566437037037037
+  },
+  {
+    "frame": 636,
+    "shot": 10,
+    "same_setup": "Blender 4.5.18 / factory startup / scripts off / relocated .blend / separate Cycles OptiX process",
+    "mae_8bit_equivalent": 0.023330046381362986,
+    "max_channel_diff_16": 209,
+    "matching_rgb16_values": 3827881,
+    "pixels": 2073600,
+    "rgb16_sha256_source": "9f5213bed326d11ff2f119d15d83a220b7c4e87ed6754d688ebaf0760aedd3d3",
+    "rgb16_sha256_reopen": "3dd530468a7fe26f956cfac27d65ae1b8be1d458e2ae8d6c5bcc4ce63df38a69",
+    "mae_vs_master_800px": 2.8121824074074073
+  }
+]

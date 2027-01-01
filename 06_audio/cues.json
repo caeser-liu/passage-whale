@@ -1,0 +1,3824 @@
+[
+  {
+    "frame": 1,
+    "sample": 0,
+    "source": "liner underway",
+    "linear_gain": 0.0158,
+    "pan": -0.87
+  },
+  {
+    "frame": 1,
+    "sample": 0,
+    "source": "liner underway",
+    "linear_gain": 0.0158,
+    "pan": 0.87
+  },
+  {
+    "frame": 4.06,
+    "sample": 6120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3685
+  },
+  {
+    "frame": 7.952,
+    "sample": 13904,
+    "source": "tread",
+    "linear_gain": 0.008923,
+    "pan": -0.5264
+  },
+  {
+    "frame": 8.136,
+    "sample": 14272,
+    "source": "tread",
+    "linear_gain": 0.006683,
+    "pan": 0.5264
+  },
+  {
+    "frame": 8.962,
+    "sample": 15924,
+    "source": "leather heel on tile",
+    "linear_gain": 0.049572,
+    "pan": -0.5264
+  },
+  {
+    "frame": 9.146,
+    "sample": 16292,
+    "source": "leather heel on tile",
+    "linear_gain": 0.037127,
+    "pan": 0.5264
+  },
+  {
+    "frame": 9.645,
+    "sample": 17290,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5264
+  },
+  {
+    "frame": 9.829,
+    "sample": 17658,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5264
+  },
+  {
+    "frame": 12.06,
+    "sample": 22120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4282
+  },
+  {
+    "frame": 15.9478,
+    "sample": 29896,
+    "source": "tread",
+    "linear_gain": 0.008245,
+    "pan": -0.6117
+  },
+  {
+    "frame": 16.1397,
+    "sample": 30279,
+    "source": "tread",
+    "linear_gain": 0.009241,
+    "pan": 0.6117
+  },
+  {
+    "frame": 16.9578,
+    "sample": 31916,
+    "source": "leather heel on tile",
+    "linear_gain": 0.045804,
+    "pan": -0.6117
+  },
+  {
+    "frame": 17.1497,
+    "sample": 32299,
+    "source": "leather heel on tile",
+    "linear_gain": 0.051341,
+    "pan": 0.6117
+  },
+  {
+    "frame": 17.6408,
+    "sample": 33282,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6117
+  },
+  {
+    "frame": 17.8327,
+    "sample": 33665,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6117
+  },
+  {
+    "frame": 20.06,
+    "sample": 38120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4857
+  },
+  {
+    "frame": 22,
+    "sample": 42000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 23.989,
+    "sample": 45978,
+    "source": "tread",
+    "linear_gain": 0.007179,
+    "pan": -0.6938
+  },
+  {
+    "frame": 24.1035,
+    "sample": 46207,
+    "source": "tread",
+    "linear_gain": 0.007791,
+    "pan": 0.6938
+  },
+  {
+    "frame": 24.999,
+    "sample": 47998,
+    "source": "leather heel on tile",
+    "linear_gain": 0.039881,
+    "pan": -0.6938
+  },
+  {
+    "frame": 25.108,
+    "sample": 48216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.01073,
+    "pan": 0.123
+  },
+  {
+    "frame": 25.1135,
+    "sample": 48227,
+    "source": "leather heel on tile",
+    "linear_gain": 0.043281,
+    "pan": 0.6938
+  },
+  {
+    "frame": 25.682,
+    "sample": 49364,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6938
+  },
+  {
+    "frame": 25.7965,
+    "sample": 49593,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6938
+  },
+  {
+    "frame": 28.06,
+    "sample": 54120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4355
+  },
+  {
+    "frame": 31.9765,
+    "sample": 61953,
+    "source": "tread",
+    "linear_gain": 0.00837,
+    "pan": -0.6222
+  },
+  {
+    "frame": 32.1422,
+    "sample": 62284,
+    "source": "tread",
+    "linear_gain": 0.007253,
+    "pan": 0.6222
+  },
+  {
+    "frame": 32.9865,
+    "sample": 63973,
+    "source": "leather heel on tile",
+    "linear_gain": 0.0465,
+    "pan": -0.6222
+  },
+  {
+    "frame": 33.1522,
+    "sample": 64304,
+    "source": "leather heel on tile",
+    "linear_gain": 0.040296,
+    "pan": 0.6222
+  },
+  {
+    "frame": 33.6695,
+    "sample": 65339,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6222
+  },
+  {
+    "frame": 33.8352,
+    "sample": 65670,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6222
+  },
+  {
+    "frame": 36.06,
+    "sample": 70120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3697
+  },
+  {
+    "frame": 39.9342,
+    "sample": 77868,
+    "source": "tread",
+    "linear_gain": 0.007461,
+    "pan": -0.5282
+  },
+  {
+    "frame": 40.1789,
+    "sample": 78358,
+    "source": "tread",
+    "linear_gain": 0.006515,
+    "pan": 0.5282
+  },
+  {
+    "frame": 40.9442,
+    "sample": 79888,
+    "source": "leather heel on tile",
+    "linear_gain": 0.04145,
+    "pan": -0.5282
+  },
+  {
+    "frame": 41.1889,
+    "sample": 80378,
+    "source": "leather heel on tile",
+    "linear_gain": 0.036194,
+    "pan": 0.5282
+  },
+  {
+    "frame": 41.6272,
+    "sample": 81254,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5282
+  },
+  {
+    "frame": 41.8719,
+    "sample": 81744,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5282
+  },
+  {
+    "frame": 44.06,
+    "sample": 86120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.409
+  },
+  {
+    "frame": 46,
+    "sample": 90000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 47.9378,
+    "sample": 93876,
+    "source": "tread",
+    "linear_gain": 0.007874,
+    "pan": -0.5843
+  },
+  {
+    "frame": 48.1047,
+    "sample": 94209,
+    "source": "tread",
+    "linear_gain": 0.007869,
+    "pan": 0.5843
+  },
+  {
+    "frame": 48.9478,
+    "sample": 95896,
+    "source": "leather heel on tile",
+    "linear_gain": 0.043746,
+    "pan": -0.5843
+  },
+  {
+    "frame": 49.108,
+    "sample": 96216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.009162,
+    "pan": 0.123
+  },
+  {
+    "frame": 49.1147,
+    "sample": 96229,
+    "source": "leather heel on tile",
+    "linear_gain": 0.043715,
+    "pan": 0.5843
+  },
+  {
+    "frame": 49.6308,
+    "sample": 97262,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5843
+  },
+  {
+    "frame": 49.7977,
+    "sample": 97595,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5843
+  },
+  {
+    "frame": 52.06,
+    "sample": 102120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4813
+  },
+  {
+    "frame": 55.9341,
+    "sample": 109868,
+    "source": "tread",
+    "linear_gain": 0.007659,
+    "pan": -0.6876
+  },
+  {
+    "frame": 56.1922,
+    "sample": 110384,
+    "source": "tread",
+    "linear_gain": 0.007503,
+    "pan": 0.6876
+  },
+  {
+    "frame": 56.9441,
+    "sample": 111888,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042548,
+    "pan": -0.6876
+  },
+  {
+    "frame": 57.2022,
+    "sample": 112404,
+    "source": "leather heel on tile",
+    "linear_gain": 0.041685,
+    "pan": 0.6876
+  },
+  {
+    "frame": 57.6271,
+    "sample": 113254,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6876
+  },
+  {
+    "frame": 57.8852,
+    "sample": 113770,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6876
+  },
+  {
+    "frame": 60.06,
+    "sample": 118120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.454
+  },
+  {
+    "frame": 63.9111,
+    "sample": 125822,
+    "source": "tread",
+    "linear_gain": 0.009691,
+    "pan": -0.6485
+  },
+  {
+    "frame": 64.1943,
+    "sample": 126389,
+    "source": "tread",
+    "linear_gain": 0.009056,
+    "pan": 0.6485
+  },
+  {
+    "frame": 64.9211,
+    "sample": 127842,
+    "source": "leather heel on tile",
+    "linear_gain": 0.053838,
+    "pan": -0.6485
+  },
+  {
+    "frame": 65.2043,
+    "sample": 128409,
+    "source": "leather heel on tile",
+    "linear_gain": 0.050313,
+    "pan": 0.6485
+  },
+  {
+    "frame": 65.6041,
+    "sample": 129208,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6485
+  },
+  {
+    "frame": 65.8873,
+    "sample": 129775,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6485
+  },
+  {
+    "frame": 68.06,
+    "sample": 134120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3772
+  },
+  {
+    "frame": 70,
+    "sample": 138000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 71.9379,
+    "sample": 141876,
+    "source": "tread",
+    "linear_gain": 0.00754,
+    "pan": -0.5388
+  },
+  {
+    "frame": 72.1539,
+    "sample": 142308,
+    "source": "tread",
+    "linear_gain": 0.006637,
+    "pan": 0.5388
+  },
+  {
+    "frame": 72.9479,
+    "sample": 143896,
+    "source": "leather heel on tile",
+    "linear_gain": 0.041892,
+    "pan": -0.5388
+  },
+  {
+    "frame": 73.108,
+    "sample": 144216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.013054,
+    "pan": 0.123
+  },
+  {
+    "frame": 73.1639,
+    "sample": 144328,
+    "source": "leather heel on tile",
+    "linear_gain": 0.036872,
+    "pan": 0.5388
+  },
+  {
+    "frame": 73.6309,
+    "sample": 145262,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5388
+  },
+  {
+    "frame": 73.8469,
+    "sample": 145694,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5388
+  },
+  {
+    "frame": 75.52,
+    "sample": 149040,
+    "source": "forward thrust",
+    "linear_gain": 0.025,
+    "pan": -0.03
+  },
+  {
+    "frame": 76.06,
+    "sample": 150120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3918
+  },
+  {
+    "frame": 79.9776,
+    "sample": 157955,
+    "source": "tread",
+    "linear_gain": 0.007508,
+    "pan": -0.5597
+  },
+  {
+    "frame": 80.1545,
+    "sample": 158309,
+    "source": "tread",
+    "linear_gain": 0.009327,
+    "pan": 0.5597
+  },
+  {
+    "frame": 80.9876,
+    "sample": 159975,
+    "source": "leather heel on tile",
+    "linear_gain": 0.041709,
+    "pan": -0.5597
+  },
+  {
+    "frame": 81,
+    "sample": 160000,
+    "source": "left stop meets brass",
+    "linear_gain": 0.184,
+    "pan": -0.343
+  },
+  {
+    "frame": 81.095,
+    "sample": 160190,
+    "source": "right stop meets brass",
+    "linear_gain": 0.159,
+    "pan": 0.31
+  },
+  {
+    "frame": 81.103,
+    "sample": 160206,
+    "source": "bronze contact",
+    "linear_gain": 0.14,
+    "pan": 0.136
+  },
+  {
+    "frame": 81.1645,
+    "sample": 160329,
+    "source": "leather heel on tile",
+    "linear_gain": 0.051814,
+    "pan": 0.5597
+  },
+  {
+    "frame": 81.6706,
+    "sample": 161341,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5597
+  },
+  {
+    "frame": 81.8475,
+    "sample": 161695,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5597
+  },
+  {
+    "frame": 82.84,
+    "sample": 163680,
+    "source": "galley bell",
+    "linear_gain": 0.063,
+    "pan": 0.564
+  },
+  {
+    "frame": 85.13,
+    "sample": 168260,
+    "source": "porcelain wobble",
+    "linear_gain": 0.096,
+    "pan": 0.2297
+  },
+  {
+    "frame": 87.75,
+    "sample": 173500,
+    "source": "porcelain wobble",
+    "linear_gain": 0.046,
+    "pan": -0.1652
+  },
+  {
+    "frame": 90.38,
+    "sample": 178760,
+    "source": "porcelain wobble",
+    "linear_gain": 0.028,
+    "pan": -0.0125
+  },
+  {
+    "frame": 93,
+    "sample": 184000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": -0.36
+  },
+  {
+    "frame": 93.41,
+    "sample": 184820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": 0.36
+  },
+  {
+    "frame": 94,
+    "sample": 186000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 107.52,
+    "sample": 213040,
+    "source": "forward thrust",
+    "linear_gain": 0.025,
+    "pan": -0.03
+  },
+  {
+    "frame": 113,
+    "sample": 224000,
+    "source": "left stop meets brass",
+    "linear_gain": 0.13984,
+    "pan": -0.343
+  },
+  {
+    "frame": 113.095,
+    "sample": 224190,
+    "source": "right stop meets brass",
+    "linear_gain": 0.12084,
+    "pan": 0.31
+  },
+  {
+    "frame": 113.103,
+    "sample": 224206,
+    "source": "bronze contact",
+    "linear_gain": 0.1064,
+    "pan": 0.136
+  },
+  {
+    "frame": 114.84,
+    "sample": 227680,
+    "source": "galley bell",
+    "linear_gain": 0.04788,
+    "pan": 0.564
+  },
+  {
+    "frame": 117.13,
+    "sample": 232260,
+    "source": "porcelain wobble",
+    "linear_gain": 0.07296,
+    "pan": -0.2429
+  },
+  {
+    "frame": 118,
+    "sample": 234000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 119,
+    "sample": 236000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": 0.18
+  },
+  {
+    "frame": 119.41,
+    "sample": 236820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": -0.18
+  },
+  {
+    "frame": 119.75,
+    "sample": 237500,
+    "source": "porcelain wobble",
+    "linear_gain": 0.03496,
+    "pan": -0.2189
+  },
+  {
+    "frame": 122.38,
+    "sample": 242760,
+    "source": "porcelain wobble",
+    "linear_gain": 0.02128,
+    "pan": 0.1663
+  },
+  {
+    "frame": 130.56,
+    "sample": 259120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4229
+  },
+  {
+    "frame": 134.4723,
+    "sample": 266945,
+    "source": "tread",
+    "linear_gain": 0.009024,
+    "pan": -0.6041
+  },
+  {
+    "frame": 134.6182,
+    "sample": 267236,
+    "source": "tread",
+    "linear_gain": 0.007985,
+    "pan": 0.6041
+  },
+  {
+    "frame": 135.4823,
+    "sample": 268965,
+    "source": "leather heel on tile",
+    "linear_gain": 0.050131,
+    "pan": -0.6041
+  },
+  {
+    "frame": 135.6282,
+    "sample": 269256,
+    "source": "leather heel on tile",
+    "linear_gain": 0.044361,
+    "pan": 0.6041
+  },
+  {
+    "frame": 136.1653,
+    "sample": 270331,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6041
+  },
+  {
+    "frame": 136.3112,
+    "sample": 270622,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6041
+  },
+  {
+    "frame": 138.06,
+    "sample": 274120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3685
+  },
+  {
+    "frame": 139,
+    "sample": 276000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": 0.591
+  },
+  {
+    "frame": 139.41,
+    "sample": 276820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": -0.591
+  },
+  {
+    "frame": 141.9629,
+    "sample": 281926,
+    "source": "tread",
+    "linear_gain": 0.007252,
+    "pan": -0.5265
+  },
+  {
+    "frame": 142,
+    "sample": 282000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 142.13,
+    "sample": 282260,
+    "source": "tread",
+    "linear_gain": 0.009155,
+    "pan": 0.5265
+  },
+  {
+    "frame": 142.9729,
+    "sample": 283946,
+    "source": "leather heel on tile",
+    "linear_gain": 0.040287,
+    "pan": -0.5265
+  },
+  {
+    "frame": 143.14,
+    "sample": 284280,
+    "source": "leather heel on tile",
+    "linear_gain": 0.050858,
+    "pan": 0.5265
+  },
+  {
+    "frame": 143.6559,
+    "sample": 285312,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5265
+  },
+  {
+    "frame": 143.823,
+    "sample": 285646,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5265
+  },
+  {
+    "frame": 145.56,
+    "sample": 289120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4107
+  },
+  {
+    "frame": 149.407,
+    "sample": 296814,
+    "source": "tread",
+    "linear_gain": 0.008426,
+    "pan": -0.5867
+  },
+  {
+    "frame": 149.6586,
+    "sample": 297317,
+    "source": "tread",
+    "linear_gain": 0.006534,
+    "pan": 0.5867
+  },
+  {
+    "frame": 150.417,
+    "sample": 298834,
+    "source": "leather heel on tile",
+    "linear_gain": 0.046813,
+    "pan": -0.5867
+  },
+  {
+    "frame": 150.608,
+    "sample": 299216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.008032,
+    "pan": 0.123
+  },
+  {
+    "frame": 150.6686,
+    "sample": 299337,
+    "source": "leather heel on tile",
+    "linear_gain": 0.036298,
+    "pan": 0.5867
+  },
+  {
+    "frame": 151.1,
+    "sample": 300200,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5867
+  },
+  {
+    "frame": 151.3516,
+    "sample": 300703,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5867
+  },
+  {
+    "frame": 153.06,
+    "sample": 304120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4798
+  },
+  {
+    "frame": 156.9187,
+    "sample": 311837,
+    "source": "tread",
+    "linear_gain": 0.007598,
+    "pan": -0.6854
+  },
+  {
+    "frame": 157.1871,
+    "sample": 312374,
+    "source": "tread",
+    "linear_gain": 0.008401,
+    "pan": 0.6854
+  },
+  {
+    "frame": 157.9287,
+    "sample": 313857,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042211,
+    "pan": -0.6854
+  },
+  {
+    "frame": 158.1971,
+    "sample": 314394,
+    "source": "leather heel on tile",
+    "linear_gain": 0.046672,
+    "pan": 0.6854
+  },
+  {
+    "frame": 158.6117,
+    "sample": 315223,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6854
+  },
+  {
+    "frame": 158.8801,
+    "sample": 315760,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6854
+  },
+  {
+    "frame": 160.56,
+    "sample": 319120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4618
+  },
+  {
+    "frame": 161,
+    "sample": 320000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": -0.5
+  },
+  {
+    "frame": 161.41,
+    "sample": 320820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": 0.5
+  },
+  {
+    "frame": 164.4927,
+    "sample": 326985,
+    "source": "tread",
+    "linear_gain": 0.008991,
+    "pan": -0.6597
+  },
+  {
+    "frame": 164.6892,
+    "sample": 327378,
+    "source": "tread",
+    "linear_gain": 0.006764,
+    "pan": 0.6597
+  },
+  {
+    "frame": 165.5027,
+    "sample": 329005,
+    "source": "leather heel on tile",
+    "linear_gain": 0.049949,
+    "pan": -0.6597
+  },
+  {
+    "frame": 165.6992,
+    "sample": 329398,
+    "source": "leather heel on tile",
+    "linear_gain": 0.037577,
+    "pan": 0.6597
+  },
+  {
+    "frame": 166,
+    "sample": 330000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 166.1857,
+    "sample": 330371,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6597
+  },
+  {
+    "frame": 166.3822,
+    "sample": 330764,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6597
+  },
+  {
+    "frame": 168.06,
+    "sample": 334120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3864
+  },
+  {
+    "frame": 171.9378,
+    "sample": 341876,
+    "source": "tread",
+    "linear_gain": 0.008547,
+    "pan": -0.552
+  },
+  {
+    "frame": 172.1636,
+    "sample": 342327,
+    "source": "tread",
+    "linear_gain": 0.007498,
+    "pan": 0.552
+  },
+  {
+    "frame": 172.9478,
+    "sample": 343896,
+    "source": "leather heel on tile",
+    "linear_gain": 0.047486,
+    "pan": -0.552
+  },
+  {
+    "frame": 173.108,
+    "sample": 344216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.013154,
+    "pan": 0.123
+  },
+  {
+    "frame": 173.1736,
+    "sample": 344347,
+    "source": "leather heel on tile",
+    "linear_gain": 0.041656,
+    "pan": 0.552
+  },
+  {
+    "frame": 173.6308,
+    "sample": 345262,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.552
+  },
+  {
+    "frame": 173.8566,
+    "sample": 345713,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.552
+  },
+  {
+    "frame": 175.56,
+    "sample": 349120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.378
+  },
+  {
+    "frame": 179.4874,
+    "sample": 356975,
+    "source": "tread",
+    "linear_gain": 0.008652,
+    "pan": -0.54
+  },
+  {
+    "frame": 179.6172,
+    "sample": 357234,
+    "source": "tread",
+    "linear_gain": 0.007393,
+    "pan": 0.54
+  },
+  {
+    "frame": 180.4974,
+    "sample": 358995,
+    "source": "leather heel on tile",
+    "linear_gain": 0.048068,
+    "pan": -0.54
+  },
+  {
+    "frame": 180.6272,
+    "sample": 359254,
+    "source": "leather heel on tile",
+    "linear_gain": 0.041073,
+    "pan": 0.54
+  },
+  {
+    "frame": 181.1804,
+    "sample": 360361,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.54
+  },
+  {
+    "frame": 181.3102,
+    "sample": 360620,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.54
+  },
+  {
+    "frame": 183.06,
+    "sample": 364120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4505
+  },
+  {
+    "frame": 186.9654,
+    "sample": 371931,
+    "source": "tread",
+    "linear_gain": 0.0084,
+    "pan": -0.6435
+  },
+  {
+    "frame": 187.1854,
+    "sample": 372371,
+    "source": "tread",
+    "linear_gain": 0.00854,
+    "pan": 0.6435
+  },
+  {
+    "frame": 187.9754,
+    "sample": 373951,
+    "source": "leather heel on tile",
+    "linear_gain": 0.046666,
+    "pan": -0.6435
+  },
+  {
+    "frame": 188.1954,
+    "sample": 374391,
+    "source": "leather heel on tile",
+    "linear_gain": 0.047444,
+    "pan": 0.6435
+  },
+  {
+    "frame": 188.6584,
+    "sample": 375317,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.6435
+  },
+  {
+    "frame": 188.8784,
+    "sample": 375757,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.6435
+  },
+  {
+    "frame": 190,
+    "sample": 378000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 195.56,
+    "sample": 389120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4466
+  },
+  {
+    "frame": 199.4518,
+    "sample": 396904,
+    "source": "tread",
+    "linear_gain": 0.007948,
+    "pan": -0.638
+  },
+  {
+    "frame": 199.6229,
+    "sample": 397246,
+    "source": "tread",
+    "linear_gain": 0.008055,
+    "pan": 0.638
+  },
+  {
+    "frame": 200.4618,
+    "sample": 398924,
+    "source": "leather heel on tile",
+    "linear_gain": 0.044155,
+    "pan": -0.638
+  },
+  {
+    "frame": 200.6329,
+    "sample": 399266,
+    "source": "leather heel on tile",
+    "linear_gain": 0.044751,
+    "pan": 0.638
+  },
+  {
+    "frame": 201.1448,
+    "sample": 400290,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.638
+  },
+  {
+    "frame": 201.3159,
+    "sample": 400632,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.638
+  },
+  {
+    "frame": 203,
+    "sample": 404000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": 0.12
+  },
+  {
+    "frame": 203.06,
+    "sample": 404120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3633
+  },
+  {
+    "frame": 203.41,
+    "sample": 404820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": -0.12
+  },
+  {
+    "frame": 206.9588,
+    "sample": 411918,
+    "source": "tread",
+    "linear_gain": 0.009015,
+    "pan": -0.519
+  },
+  {
+    "frame": 207.1018,
+    "sample": 412204,
+    "source": "tread",
+    "linear_gain": 0.008734,
+    "pan": 0.519
+  },
+  {
+    "frame": 207.9688,
+    "sample": 413938,
+    "source": "leather heel on tile",
+    "linear_gain": 0.050086,
+    "pan": -0.519
+  },
+  {
+    "frame": 208.1118,
+    "sample": 414224,
+    "source": "leather heel on tile",
+    "linear_gain": 0.048525,
+    "pan": 0.519
+  },
+  {
+    "frame": 208.6518,
+    "sample": 415304,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.519
+  },
+  {
+    "frame": 208.7948,
+    "sample": 415590,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.519
+  },
+  {
+    "frame": 210.56,
+    "sample": 419120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3541
+  },
+  {
+    "frame": 214,
+    "sample": 426000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 214.4271,
+    "sample": 426854,
+    "source": "tread",
+    "linear_gain": 0.008205,
+    "pan": -0.5058
+  },
+  {
+    "frame": 214.6721,
+    "sample": 427344,
+    "source": "tread",
+    "linear_gain": 0.006977,
+    "pan": 0.5058
+  },
+  {
+    "frame": 215.4371,
+    "sample": 428874,
+    "source": "leather heel on tile",
+    "linear_gain": 0.045584,
+    "pan": -0.5058
+  },
+  {
+    "frame": 215.608,
+    "sample": 429216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.014085,
+    "pan": 0.123
+  },
+  {
+    "frame": 215.6821,
+    "sample": 429364,
+    "source": "leather heel on tile",
+    "linear_gain": 0.038763,
+    "pan": 0.5058
+  },
+  {
+    "frame": 216.1201,
+    "sample": 430240,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5058
+  },
+  {
+    "frame": 216.3651,
+    "sample": 430730,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5058
+  },
+  {
+    "frame": 218.06,
+    "sample": 434120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.4048
+  },
+  {
+    "frame": 221.9649,
+    "sample": 441930,
+    "source": "tread",
+    "linear_gain": 0.009663,
+    "pan": -0.5783
+  },
+  {
+    "frame": 222.1234,
+    "sample": 442247,
+    "source": "tread",
+    "linear_gain": 0.008659,
+    "pan": 0.5783
+  },
+  {
+    "frame": 222.9749,
+    "sample": 443950,
+    "source": "leather heel on tile",
+    "linear_gain": 0.053685,
+    "pan": -0.5783
+  },
+  {
+    "frame": 223.1334,
+    "sample": 444267,
+    "source": "leather heel on tile",
+    "linear_gain": 0.048105,
+    "pan": 0.5783
+  },
+  {
+    "frame": 223.6579,
+    "sample": 445316,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5783
+  },
+  {
+    "frame": 223.8164,
+    "sample": 445633,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5783
+  },
+  {
+    "frame": 225.56,
+    "sample": 449120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.3914
+  },
+  {
+    "frame": 229.4063,
+    "sample": 456813,
+    "source": "tread",
+    "linear_gain": 0.009078,
+    "pan": -0.5592
+  },
+  {
+    "frame": 229.6491,
+    "sample": 457298,
+    "source": "tread",
+    "linear_gain": 0.0077,
+    "pan": 0.5592
+  },
+  {
+    "frame": 230.4163,
+    "sample": 458833,
+    "source": "leather heel on tile",
+    "linear_gain": 0.050432,
+    "pan": -0.5592
+  },
+  {
+    "frame": 230.6591,
+    "sample": 459318,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042776,
+    "pan": 0.5592
+  },
+  {
+    "frame": 231.0993,
+    "sample": 460199,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.5592
+  },
+  {
+    "frame": 231.3421,
+    "sample": 460684,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.5592
+  },
+  {
+    "frame": 233.06,
+    "sample": 464120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.2854
+  },
+  {
+    "frame": 236.9192,
+    "sample": 471838,
+    "source": "tread",
+    "linear_gain": 0.007784,
+    "pan": -0.4077
+  },
+  {
+    "frame": 237.1586,
+    "sample": 472317,
+    "source": "tread",
+    "linear_gain": 0.008108,
+    "pan": 0.4077
+  },
+  {
+    "frame": 237.9292,
+    "sample": 473858,
+    "source": "leather heel on tile",
+    "linear_gain": 0.043243,
+    "pan": -0.4077
+  },
+  {
+    "frame": 238,
+    "sample": 474000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 238.108,
+    "sample": 474216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.013587,
+    "pan": 0.123
+  },
+  {
+    "frame": 238.1686,
+    "sample": 474337,
+    "source": "leather heel on tile",
+    "linear_gain": 0.045045,
+    "pan": 0.4077
+  },
+  {
+    "frame": 238.6122,
+    "sample": 475224,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.4077
+  },
+  {
+    "frame": 238.8516,
+    "sample": 475703,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.4077
+  },
+  {
+    "frame": 240.56,
+    "sample": 479120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.2015
+  },
+  {
+    "frame": 244.4188,
+    "sample": 486838,
+    "source": "tread",
+    "linear_gain": 0.007751,
+    "pan": -0.2879
+  },
+  {
+    "frame": 244.66,
+    "sample": 487320,
+    "source": "tread",
+    "linear_gain": 0.008386,
+    "pan": 0.2879
+  },
+  {
+    "frame": 245.4288,
+    "sample": 488858,
+    "source": "leather heel on tile",
+    "linear_gain": 0.043061,
+    "pan": -0.2879
+  },
+  {
+    "frame": 245.67,
+    "sample": 489340,
+    "source": "leather heel on tile",
+    "linear_gain": 0.046587,
+    "pan": 0.2879
+  },
+  {
+    "frame": 246.1118,
+    "sample": 490224,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.2879
+  },
+  {
+    "frame": 246.353,
+    "sample": 490706,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.2879
+  },
+  {
+    "frame": 248.06,
+    "sample": 494120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.2096
+  },
+  {
+    "frame": 251.9187,
+    "sample": 501837,
+    "source": "tread",
+    "linear_gain": 0.008713,
+    "pan": -0.2995
+  },
+  {
+    "frame": 252.1471,
+    "sample": 502294,
+    "source": "tread",
+    "linear_gain": 0.00825,
+    "pan": 0.2995
+  },
+  {
+    "frame": 252.9287,
+    "sample": 503857,
+    "source": "leather heel on tile",
+    "linear_gain": 0.048403,
+    "pan": -0.2995
+  },
+  {
+    "frame": 253.1571,
+    "sample": 504314,
+    "source": "leather heel on tile",
+    "linear_gain": 0.045834,
+    "pan": 0.2995
+  },
+  {
+    "frame": 253.6117,
+    "sample": 505223,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.2995
+  },
+  {
+    "frame": 253.8401,
+    "sample": 505680,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.2995
+  },
+  {
+    "frame": 255.56,
+    "sample": 509120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.2205
+  },
+  {
+    "frame": 259.4389,
+    "sample": 516878,
+    "source": "tread",
+    "linear_gain": 0.00867,
+    "pan": -0.315
+  },
+  {
+    "frame": 259.6644,
+    "sample": 517329,
+    "source": "tread",
+    "linear_gain": 0.007039,
+    "pan": 0.315
+  },
+  {
+    "frame": 260.4489,
+    "sample": 518898,
+    "source": "leather heel on tile",
+    "linear_gain": 0.048168,
+    "pan": -0.315
+  },
+  {
+    "frame": 260.608,
+    "sample": 519216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.008195,
+    "pan": 0.123
+  },
+  {
+    "frame": 260.6744,
+    "sample": 519349,
+    "source": "leather heel on tile",
+    "linear_gain": 0.039105,
+    "pan": 0.315
+  },
+  {
+    "frame": 261.1319,
+    "sample": 520264,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.315
+  },
+  {
+    "frame": 261.3574,
+    "sample": 520715,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.315
+  },
+  {
+    "frame": 262,
+    "sample": 522000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 262,
+    "sample": 522000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": -0.15
+  },
+  {
+    "frame": 262.41,
+    "sample": 522820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": 0.15
+  },
+  {
+    "frame": 263.06,
+    "sample": 524120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.1344
+  },
+  {
+    "frame": 266.989,
+    "sample": 531978,
+    "source": "tread",
+    "linear_gain": 0.009325,
+    "pan": -0.1919
+  },
+  {
+    "frame": 267.1791,
+    "sample": 532358,
+    "source": "tread",
+    "linear_gain": 0.007807,
+    "pan": 0.1919
+  },
+  {
+    "frame": 267.999,
+    "sample": 533998,
+    "source": "leather heel on tile",
+    "linear_gain": 0.051805,
+    "pan": -0.1919
+  },
+  {
+    "frame": 268.1891,
+    "sample": 534378,
+    "source": "leather heel on tile",
+    "linear_gain": 0.043372,
+    "pan": 0.1919
+  },
+  {
+    "frame": 268.682,
+    "sample": 535364,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.1919
+  },
+  {
+    "frame": 268.8721,
+    "sample": 535744,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.1919
+  },
+  {
+    "frame": 270.56,
+    "sample": 539120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.007
+  },
+  {
+    "frame": 274.4732,
+    "sample": 546946,
+    "source": "tread",
+    "linear_gain": 0.008108,
+    "pan": -0.01
+  },
+  {
+    "frame": 274.6592,
+    "sample": 547318,
+    "source": "tread",
+    "linear_gain": 0.008563,
+    "pan": 0.01
+  },
+  {
+    "frame": 275.4832,
+    "sample": 548966,
+    "source": "leather heel on tile",
+    "linear_gain": 0.045043,
+    "pan": -0.01
+  },
+  {
+    "frame": 275.6692,
+    "sample": 549338,
+    "source": "leather heel on tile",
+    "linear_gain": 0.047574,
+    "pan": 0.01
+  },
+  {
+    "frame": 276.1662,
+    "sample": 550332,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.01
+  },
+  {
+    "frame": 276.3522,
+    "sample": 550704,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.01
+  },
+  {
+    "frame": 278.06,
+    "sample": 554120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0409
+  },
+  {
+    "frame": 281.9285,
+    "sample": 561857,
+    "source": "tread",
+    "linear_gain": 0.00751,
+    "pan": 0.0584
+  },
+  {
+    "frame": 282.1767,
+    "sample": 562353,
+    "source": "tread",
+    "linear_gain": 0.007737,
+    "pan": -0.0584
+  },
+  {
+    "frame": 282.9385,
+    "sample": 563877,
+    "source": "leather heel on tile",
+    "linear_gain": 0.041723,
+    "pan": 0.0584
+  },
+  {
+    "frame": 283.108,
+    "sample": 564216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.010735,
+    "pan": 0.123
+  },
+  {
+    "frame": 283.1867,
+    "sample": 564373,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042981,
+    "pan": -0.0584
+  },
+  {
+    "frame": 283.6215,
+    "sample": 565243,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0584
+  },
+  {
+    "frame": 283.8697,
+    "sample": 565739,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0584
+  },
+  {
+    "frame": 286,
+    "sample": 570000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 291.06,
+    "sample": 580120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0586
+  },
+  {
+    "frame": 294.9841,
+    "sample": 587968,
+    "source": "tread",
+    "linear_gain": 0.007717,
+    "pan": -0.0837
+  },
+  {
+    "frame": 295.1515,
+    "sample": 588303,
+    "source": "tread",
+    "linear_gain": 0.007544,
+    "pan": 0.0837
+  },
+  {
+    "frame": 295.9941,
+    "sample": 589988,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042874,
+    "pan": -0.0837
+  },
+  {
+    "frame": 296.1615,
+    "sample": 590323,
+    "source": "leather heel on tile",
+    "linear_gain": 0.04191,
+    "pan": 0.0837
+  },
+  {
+    "frame": 296.6771,
+    "sample": 591354,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0837
+  },
+  {
+    "frame": 296.8445,
+    "sample": 591689,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0837
+  },
+  {
+    "frame": 298,
+    "sample": 594000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": 0.12
+  },
+  {
+    "frame": 298.41,
+    "sample": 594820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": -0.12
+  },
+  {
+    "frame": 301.06,
+    "sample": 600120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0211
+  },
+  {
+    "frame": 304.04,
+    "sample": 606080,
+    "source": "sill",
+    "linear_gain": 0.064,
+    "pan": 0.05
+  },
+  {
+    "frame": 304.9202,
+    "sample": 607840,
+    "source": "tread",
+    "linear_gain": 0.007112,
+    "pan": 0.0302
+  },
+  {
+    "frame": 305.1015,
+    "sample": 608203,
+    "source": "tread",
+    "linear_gain": 0.00927,
+    "pan": -0.0302
+  },
+  {
+    "frame": 305.9302,
+    "sample": 609860,
+    "source": "leather heel on tile",
+    "linear_gain": 0.039512,
+    "pan": 0.0302
+  },
+  {
+    "frame": 306.1115,
+    "sample": 610223,
+    "source": "leather heel on tile",
+    "linear_gain": 0.051502,
+    "pan": -0.0302
+  },
+  {
+    "frame": 306.6132,
+    "sample": 611226,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0302
+  },
+  {
+    "frame": 306.7945,
+    "sample": 611589,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0302
+  },
+  {
+    "frame": 310,
+    "sample": 618000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 311.06,
+    "sample": 620120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0466
+  },
+  {
+    "frame": 314.9838,
+    "sample": 627968,
+    "source": "tread",
+    "linear_gain": 0.005942,
+    "pan": 0.0665
+  },
+  {
+    "frame": 315.195,
+    "sample": 628390,
+    "source": "tread",
+    "linear_gain": 0.006981,
+    "pan": -0.0665
+  },
+  {
+    "frame": 315.9938,
+    "sample": 629988,
+    "source": "soft tread on rug",
+    "linear_gain": 0.033012,
+    "pan": 0.0665
+  },
+  {
+    "frame": 316.108,
+    "sample": 630216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.008708,
+    "pan": 0.123
+  },
+  {
+    "frame": 316.205,
+    "sample": 630410,
+    "source": "leather heel on tile",
+    "linear_gain": 0.038781,
+    "pan": -0.0665
+  },
+  {
+    "frame": 316.888,
+    "sample": 631776,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0665
+  },
+  {
+    "frame": 321.06,
+    "sample": 640120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0477
+  },
+  {
+    "frame": 324.9266,
+    "sample": 647853,
+    "source": "tread",
+    "linear_gain": 0.0071,
+    "pan": -0.0681
+  },
+  {
+    "frame": 325.1571,
+    "sample": 648314,
+    "source": "tread",
+    "linear_gain": 0.007618,
+    "pan": 0.0681
+  },
+  {
+    "frame": 325.9366,
+    "sample": 649873,
+    "source": "soft tread on rug",
+    "linear_gain": 0.039445,
+    "pan": -0.0681
+  },
+  {
+    "frame": 326.1671,
+    "sample": 650334,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042322,
+    "pan": 0.0681
+  },
+  {
+    "frame": 326.8501,
+    "sample": 651700,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0681
+  },
+  {
+    "frame": 331.06,
+    "sample": 660120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0194
+  },
+  {
+    "frame": 334,
+    "sample": 666000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 334.9782,
+    "sample": 667956,
+    "source": "tread",
+    "linear_gain": 0.005927,
+    "pan": -0.0277
+  },
+  {
+    "frame": 335.1304,
+    "sample": 668261,
+    "source": "tread",
+    "linear_gain": 0.007658,
+    "pan": 0.0277
+  },
+  {
+    "frame": 335.9882,
+    "sample": 669976,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032926,
+    "pan": -0.0277
+  },
+  {
+    "frame": 336.1404,
+    "sample": 670281,
+    "source": "leather heel on tile",
+    "linear_gain": 0.042545,
+    "pan": 0.0277
+  },
+  {
+    "frame": 336.8234,
+    "sample": 671647,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0277
+  },
+  {
+    "frame": 341.06,
+    "sample": 680120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0587
+  },
+  {
+    "frame": 344.9728,
+    "sample": 687946,
+    "source": "tread",
+    "linear_gain": 0.006922,
+    "pan": 0.0839
+  },
+  {
+    "frame": 345.1153,
+    "sample": 688231,
+    "source": "tread",
+    "linear_gain": 0.008573,
+    "pan": -0.0839
+  },
+  {
+    "frame": 345.9828,
+    "sample": 689966,
+    "source": "soft tread on rug",
+    "linear_gain": 0.038458,
+    "pan": 0.0839
+  },
+  {
+    "frame": 346.108,
+    "sample": 690216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.009926,
+    "pan": 0.123
+  },
+  {
+    "frame": 346.1253,
+    "sample": 690251,
+    "source": "leather heel on tile",
+    "linear_gain": 0.047629,
+    "pan": -0.0839
+  },
+  {
+    "frame": 346.8083,
+    "sample": 691617,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0839
+  },
+  {
+    "frame": 351.06,
+    "sample": 700120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0141
+  },
+  {
+    "frame": 354.9225,
+    "sample": 707845,
+    "source": "tread",
+    "linear_gain": 0.004999,
+    "pan": -0.0202
+  },
+  {
+    "frame": 355.1636,
+    "sample": 708327,
+    "source": "tread",
+    "linear_gain": 0.006492,
+    "pan": 0.0202
+  },
+  {
+    "frame": 355.9325,
+    "sample": 709865,
+    "source": "soft tread on rug",
+    "linear_gain": 0.027774,
+    "pan": -0.0202
+  },
+  {
+    "frame": 356.1736,
+    "sample": 710347,
+    "source": "leather heel on tile",
+    "linear_gain": 0.036065,
+    "pan": 0.0202
+  },
+  {
+    "frame": 356.8566,
+    "sample": 711713,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0202
+  },
+  {
+    "frame": 358,
+    "sample": 714000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 361.06,
+    "sample": 720120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0507
+  },
+  {
+    "frame": 364.9531,
+    "sample": 727906,
+    "source": "tread",
+    "linear_gain": 0.007261,
+    "pan": -0.0724
+  },
+  {
+    "frame": 365.1043,
+    "sample": 728209,
+    "source": "tread",
+    "linear_gain": 0.00816,
+    "pan": 0.0724
+  },
+  {
+    "frame": 365.9631,
+    "sample": 729926,
+    "source": "soft tread on rug",
+    "linear_gain": 0.040338,
+    "pan": -0.0724
+  },
+  {
+    "frame": 366.1143,
+    "sample": 730229,
+    "source": "leather heel on tile",
+    "linear_gain": 0.045334,
+    "pan": 0.0724
+  },
+  {
+    "frame": 366.7973,
+    "sample": 731595,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0724
+  },
+  {
+    "frame": 371.06,
+    "sample": 740120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.043
+  },
+  {
+    "frame": 374.9351,
+    "sample": 747870,
+    "source": "tread",
+    "linear_gain": 0.005974,
+    "pan": 0.0615
+  },
+  {
+    "frame": 375.1083,
+    "sample": 748217,
+    "source": "tread",
+    "linear_gain": 0.008006,
+    "pan": -0.0615
+  },
+  {
+    "frame": 375.9451,
+    "sample": 749890,
+    "source": "soft tread on rug",
+    "linear_gain": 0.033188,
+    "pan": 0.0615
+  },
+  {
+    "frame": 376.108,
+    "sample": 750216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.008281,
+    "pan": 0.123
+  },
+  {
+    "frame": 376.1183,
+    "sample": 750237,
+    "source": "leather heel on tile",
+    "linear_gain": 0.044476,
+    "pan": -0.0615
+  },
+  {
+    "frame": 376.8013,
+    "sample": 751603,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0615
+  },
+  {
+    "frame": 381.06,
+    "sample": 760120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0261
+  },
+  {
+    "frame": 382,
+    "sample": 762000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 384.9434,
+    "sample": 767887,
+    "source": "tread",
+    "linear_gain": 0.006503,
+    "pan": 0.0373
+  },
+  {
+    "frame": 385.1395,
+    "sample": 768279,
+    "source": "tread",
+    "linear_gain": 0.007259,
+    "pan": -0.0373
+  },
+  {
+    "frame": 385.9534,
+    "sample": 769907,
+    "source": "soft tread on rug",
+    "linear_gain": 0.036129,
+    "pan": 0.0373
+  },
+  {
+    "frame": 386.1495,
+    "sample": 770299,
+    "source": "leather heel on tile",
+    "linear_gain": 0.040329,
+    "pan": -0.0373
+  },
+  {
+    "frame": 386.8325,
+    "sample": 771665,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": -0.0373
+  },
+  {
+    "frame": 391.06,
+    "sample": 780120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0579
+  },
+  {
+    "frame": 394.9167,
+    "sample": 787833,
+    "source": "tread",
+    "linear_gain": 0.005721,
+    "pan": -0.0828
+  },
+  {
+    "frame": 395.1449,
+    "sample": 788290,
+    "source": "tread",
+    "linear_gain": 0.006712,
+    "pan": 0.0828
+  },
+  {
+    "frame": 395.9267,
+    "sample": 789853,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031783,
+    "pan": -0.0828
+  },
+  {
+    "frame": 396.1549,
+    "sample": 790310,
+    "source": "leather heel on tile",
+    "linear_gain": 0.037289,
+    "pan": 0.0828
+  },
+  {
+    "frame": 396.8379,
+    "sample": 791676,
+    "source": "toe down",
+    "linear_gain": 0.014,
+    "pan": 0.0828
+  },
+  {
+    "frame": 401.06,
+    "sample": 800120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0069
+  },
+  {
+    "frame": 404.9413,
+    "sample": 807883,
+    "source": "tread",
+    "linear_gain": 0.006065,
+    "pan": 0.0099
+  },
+  {
+    "frame": 405.04,
+    "sample": 808080,
+    "source": "sill",
+    "linear_gain": 0.064,
+    "pan": 0.05
+  },
+  {
+    "frame": 405.1352,
+    "sample": 808270,
+    "source": "tread",
+    "linear_gain": 0.005461,
+    "pan": -0.0099
+  },
+  {
+    "frame": 405.9513,
+    "sample": 809903,
+    "source": "soft tread on rug",
+    "linear_gain": 0.033696,
+    "pan": 0.0099
+  },
+  {
+    "frame": 406,
+    "sample": 810000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 406.108,
+    "sample": 810216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.014976,
+    "pan": 0.123
+  },
+  {
+    "frame": 406.1452,
+    "sample": 810290,
+    "source": "soft tread on rug",
+    "linear_gain": 0.030337,
+    "pan": -0.0099
+  },
+  {
+    "frame": 409,
+    "sample": 816000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": 0.228
+  },
+  {
+    "frame": 409.41,
+    "sample": 816820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": -0.228
+  },
+  {
+    "frame": 411.06,
+    "sample": 820120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.054
+  },
+  {
+    "frame": 414.9909,
+    "sample": 827982,
+    "source": "tread",
+    "linear_gain": 0.005762,
+    "pan": 0.0771
+  },
+  {
+    "frame": 415.1197,
+    "sample": 828239,
+    "source": "tread",
+    "linear_gain": 0.006673,
+    "pan": -0.0771
+  },
+  {
+    "frame": 416.0009,
+    "sample": 830002,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032012,
+    "pan": 0.0771
+  },
+  {
+    "frame": 416.1297,
+    "sample": 830259,
+    "source": "soft tread on rug",
+    "linear_gain": 0.037073,
+    "pan": -0.0771
+  },
+  {
+    "frame": 421.06,
+    "sample": 840120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": -0.0377
+  },
+  {
+    "frame": 424.9132,
+    "sample": 847826,
+    "source": "tread",
+    "linear_gain": 0.006974,
+    "pan": -0.0539
+  },
+  {
+    "frame": 425.1368,
+    "sample": 848274,
+    "source": "tread",
+    "linear_gain": 0.007123,
+    "pan": 0.0539
+  },
+  {
+    "frame": 425.9232,
+    "sample": 849846,
+    "source": "soft tread on rug",
+    "linear_gain": 0.038746,
+    "pan": -0.0539
+  },
+  {
+    "frame": 426.1468,
+    "sample": 850294,
+    "source": "soft tread on rug",
+    "linear_gain": 0.039571,
+    "pan": 0.0539
+  },
+  {
+    "frame": 430,
+    "sample": 858000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 432.81,
+    "sample": 863620,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.0406
+  },
+  {
+    "frame": 436.692,
+    "sample": 871384,
+    "source": "tread",
+    "linear_gain": 0.005653,
+    "pan": 0.058
+  },
+  {
+    "frame": 436.8867,
+    "sample": 871773,
+    "source": "tread",
+    "linear_gain": 0.00499,
+    "pan": -0.058
+  },
+  {
+    "frame": 437.702,
+    "sample": 873404,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031408,
+    "pan": 0.058
+  },
+  {
+    "frame": 437.8967,
+    "sample": 873793,
+    "source": "soft tread on rug",
+    "linear_gain": 0.027725,
+    "pan": -0.058
+  },
+  {
+    "frame": 439.56,
+    "sample": 877120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.1599
+  },
+  {
+    "frame": 443.4726,
+    "sample": 884945,
+    "source": "tread",
+    "linear_gain": 0.006478,
+    "pan": 0.2284
+  },
+  {
+    "frame": 443.6785,
+    "sample": 885357,
+    "source": "tread",
+    "linear_gain": 0.006741,
+    "pan": -0.2284
+  },
+  {
+    "frame": 444.4826,
+    "sample": 886965,
+    "source": "soft tread on rug",
+    "linear_gain": 0.035989,
+    "pan": 0.2284
+  },
+  {
+    "frame": 444.6885,
+    "sample": 887377,
+    "source": "soft tread on rug",
+    "linear_gain": 0.03745,
+    "pan": -0.2284
+  },
+  {
+    "frame": 446.31,
+    "sample": 890620,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.2091
+  },
+  {
+    "frame": 450.2186,
+    "sample": 898437,
+    "source": "tread",
+    "linear_gain": 0.006124,
+    "pan": 0.2987
+  },
+  {
+    "frame": 450.3764,
+    "sample": 898753,
+    "source": "tread",
+    "linear_gain": 0.006165,
+    "pan": -0.2987
+  },
+  {
+    "frame": 451.2286,
+    "sample": 900457,
+    "source": "soft tread on rug",
+    "linear_gain": 0.034024,
+    "pan": 0.2987
+  },
+  {
+    "frame": 451.358,
+    "sample": 900716,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.009195,
+    "pan": 0.123
+  },
+  {
+    "frame": 451.3864,
+    "sample": 900773,
+    "source": "soft tread on rug",
+    "linear_gain": 0.034252,
+    "pan": -0.2987
+  },
+  {
+    "frame": 453.06,
+    "sample": 904120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.1925
+  },
+  {
+    "frame": 454,
+    "sample": 906000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 456.9939,
+    "sample": 911988,
+    "source": "tread",
+    "linear_gain": 0.005338,
+    "pan": 0.275
+  },
+  {
+    "frame": 457.1738,
+    "sample": 912348,
+    "source": "tread",
+    "linear_gain": 0.005869,
+    "pan": -0.275
+  },
+  {
+    "frame": 458.0039,
+    "sample": 914008,
+    "source": "soft tread on rug",
+    "linear_gain": 0.029653,
+    "pan": 0.275
+  },
+  {
+    "frame": 458.1838,
+    "sample": 914368,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032607,
+    "pan": -0.275
+  },
+  {
+    "frame": 459.81,
+    "sample": 917620,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.2012
+  },
+  {
+    "frame": 463.7145,
+    "sample": 925429,
+    "source": "tread",
+    "linear_gain": 0.005891,
+    "pan": 0.2874
+  },
+  {
+    "frame": 463.927,
+    "sample": 925854,
+    "source": "tread",
+    "linear_gain": 0.005131,
+    "pan": -0.2874
+  },
+  {
+    "frame": 464.7245,
+    "sample": 927449,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032729,
+    "pan": 0.2874
+  },
+  {
+    "frame": 464.937,
+    "sample": 927874,
+    "source": "soft tread on rug",
+    "linear_gain": 0.028508,
+    "pan": -0.2874
+  },
+  {
+    "frame": 466.56,
+    "sample": 931120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.2865
+  },
+  {
+    "frame": 468,
+    "sample": 934000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": -0.53
+  },
+  {
+    "frame": 468.41,
+    "sample": 934820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": 0.53
+  },
+  {
+    "frame": 470.404,
+    "sample": 938808,
+    "source": "tread",
+    "linear_gain": 0.006381,
+    "pan": 0.4093
+  },
+  {
+    "frame": 470.6241,
+    "sample": 939248,
+    "source": "tread",
+    "linear_gain": 0.005963,
+    "pan": -0.4093
+  },
+  {
+    "frame": 471.414,
+    "sample": 940828,
+    "source": "soft tread on rug",
+    "linear_gain": 0.03545,
+    "pan": 0.4093
+  },
+  {
+    "frame": 471.608,
+    "sample": 941216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.01398,
+    "pan": 0.123
+  },
+  {
+    "frame": 471.6341,
+    "sample": 941268,
+    "source": "soft tread on rug",
+    "linear_gain": 0.033129,
+    "pan": -0.4093
+  },
+  {
+    "frame": 473.31,
+    "sample": 944620,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3879
+  },
+  {
+    "frame": 477.1971,
+    "sample": 952394,
+    "source": "tread",
+    "linear_gain": 0.005203,
+    "pan": 0.5542
+  },
+  {
+    "frame": 477.3999,
+    "sample": 952800,
+    "source": "tread",
+    "linear_gain": 0.005506,
+    "pan": -0.5542
+  },
+  {
+    "frame": 478,
+    "sample": 954000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 478.2071,
+    "sample": 954414,
+    "source": "soft tread on rug",
+    "linear_gain": 0.028904,
+    "pan": 0.5542
+  },
+  {
+    "frame": 478.4099,
+    "sample": 954820,
+    "source": "soft tread on rug",
+    "linear_gain": 0.03059,
+    "pan": -0.5542
+  },
+  {
+    "frame": 480.06,
+    "sample": 958120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4157
+  },
+  {
+    "frame": 483.9171,
+    "sample": 965834,
+    "source": "tread",
+    "linear_gain": 0.00733,
+    "pan": 0.5939
+  },
+  {
+    "frame": 484.1362,
+    "sample": 966272,
+    "source": "tread",
+    "linear_gain": 0.006844,
+    "pan": -0.5939
+  },
+  {
+    "frame": 484.9271,
+    "sample": 967854,
+    "source": "soft tread on rug",
+    "linear_gain": 0.040722,
+    "pan": 0.5939
+  },
+  {
+    "frame": 485.1462,
+    "sample": 968292,
+    "source": "soft tread on rug",
+    "linear_gain": 0.038022,
+    "pan": -0.5939
+  },
+  {
+    "frame": 486.81,
+    "sample": 971620,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3738
+  },
+  {
+    "frame": 490.7352,
+    "sample": 979470,
+    "source": "tread",
+    "linear_gain": 0.004858,
+    "pan": 0.534
+  },
+  {
+    "frame": 490.8866,
+    "sample": 979773,
+    "source": "tread",
+    "linear_gain": 0.005663,
+    "pan": -0.534
+  },
+  {
+    "frame": 491.7452,
+    "sample": 981490,
+    "source": "soft tread on rug",
+    "linear_gain": 0.026989,
+    "pan": 0.534
+  },
+  {
+    "frame": 491.858,
+    "sample": 981716,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.01279,
+    "pan": 0.123
+  },
+  {
+    "frame": 491.8966,
+    "sample": 981793,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031463,
+    "pan": -0.534
+  },
+  {
+    "frame": 493.56,
+    "sample": 985120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3537
+  },
+  {
+    "frame": 497.4668,
+    "sample": 992934,
+    "source": "tread",
+    "linear_gain": 0.006591,
+    "pan": 0.5053
+  },
+  {
+    "frame": 497.6244,
+    "sample": 993249,
+    "source": "tread",
+    "linear_gain": 0.005381,
+    "pan": -0.5053
+  },
+  {
+    "frame": 498.4768,
+    "sample": 994954,
+    "source": "soft tread on rug",
+    "linear_gain": 0.036616,
+    "pan": 0.5053
+  },
+  {
+    "frame": 498.6344,
+    "sample": 995269,
+    "source": "soft tread on rug",
+    "linear_gain": 0.029895,
+    "pan": -0.5053
+  },
+  {
+    "frame": 500.31,
+    "sample": 998620,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4076
+  },
+  {
+    "frame": 502,
+    "sample": 1002000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 504.2077,
+    "sample": 1006415,
+    "source": "tread",
+    "linear_gain": 0.00587,
+    "pan": 0.5823
+  },
+  {
+    "frame": 504.4325,
+    "sample": 1006865,
+    "source": "tread",
+    "linear_gain": 0.00646,
+    "pan": -0.5823
+  },
+  {
+    "frame": 505.2177,
+    "sample": 1008435,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032613,
+    "pan": 0.5823
+  },
+  {
+    "frame": 505.4425,
+    "sample": 1008885,
+    "source": "soft tread on rug",
+    "linear_gain": 0.035887,
+    "pan": -0.5823
+  },
+  {
+    "frame": 507.06,
+    "sample": 1012120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.476
+  },
+  {
+    "frame": 510.9656,
+    "sample": 1019931,
+    "source": "tread",
+    "linear_gain": 0.005829,
+    "pan": 0.68
+  },
+  {
+    "frame": 511.1882,
+    "sample": 1020376,
+    "source": "tread",
+    "linear_gain": 0.006046,
+    "pan": -0.68
+  },
+  {
+    "frame": 511.9756,
+    "sample": 1021951,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032385,
+    "pan": 0.68
+  },
+  {
+    "frame": 512.108,
+    "sample": 1022216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.008211,
+    "pan": 0.123
+  },
+  {
+    "frame": 512.1982,
+    "sample": 1022396,
+    "source": "soft tread on rug",
+    "linear_gain": 0.033589,
+    "pan": -0.68
+  },
+  {
+    "frame": 513.56,
+    "sample": 1025120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4748
+  },
+  {
+    "frame": 517.4756,
+    "sample": 1032951,
+    "source": "tread",
+    "linear_gain": 0.005532,
+    "pan": 0.6782
+  },
+  {
+    "frame": 517.6947,
+    "sample": 1033389,
+    "source": "tread",
+    "linear_gain": 0.005055,
+    "pan": -0.6782
+  },
+  {
+    "frame": 518.06,
+    "sample": 1034120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4335
+  },
+  {
+    "frame": 518.4856,
+    "sample": 1034971,
+    "source": "soft tread on rug",
+    "linear_gain": 0.030736,
+    "pan": 0.6782
+  },
+  {
+    "frame": 518.7047,
+    "sample": 1035409,
+    "source": "soft tread on rug",
+    "linear_gain": 0.028081,
+    "pan": -0.6782
+  },
+  {
+    "frame": 521.9533,
+    "sample": 1041907,
+    "source": "tread",
+    "linear_gain": 0.006194,
+    "pan": 0.6193
+  },
+  {
+    "frame": 522.1833,
+    "sample": 1042367,
+    "source": "tread",
+    "linear_gain": 0.006497,
+    "pan": -0.6193
+  },
+  {
+    "frame": 522.56,
+    "sample": 1043120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.388
+  },
+  {
+    "frame": 522.9633,
+    "sample": 1043927,
+    "source": "soft tread on rug",
+    "linear_gain": 0.03441,
+    "pan": 0.6193
+  },
+  {
+    "frame": 523.1933,
+    "sample": 1044387,
+    "source": "soft tread on rug",
+    "linear_gain": 0.036095,
+    "pan": -0.6193
+  },
+  {
+    "frame": 526,
+    "sample": 1050000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 526.4119,
+    "sample": 1050824,
+    "source": "tread",
+    "linear_gain": 0.005859,
+    "pan": 0.5543
+  },
+  {
+    "frame": 526.6532,
+    "sample": 1051306,
+    "source": "tread",
+    "linear_gain": 0.005655,
+    "pan": -0.5543
+  },
+  {
+    "frame": 527.06,
+    "sample": 1052120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3682
+  },
+  {
+    "frame": 527.4219,
+    "sample": 1052844,
+    "source": "soft tread on rug",
+    "linear_gain": 0.03255,
+    "pan": 0.5543
+  },
+  {
+    "frame": 527.608,
+    "sample": 1053216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.010264,
+    "pan": 0.123
+  },
+  {
+    "frame": 527.6632,
+    "sample": 1053326,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031416,
+    "pan": -0.5543
+  },
+  {
+    "frame": 530.9517,
+    "sample": 1059903,
+    "source": "tread",
+    "linear_gain": 0.006249,
+    "pan": 0.526
+  },
+  {
+    "frame": 531.1832,
+    "sample": 1060366,
+    "source": "tread",
+    "linear_gain": 0.005313,
+    "pan": -0.526
+  },
+  {
+    "frame": 531.56,
+    "sample": 1061120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3873
+  },
+  {
+    "frame": 531.9617,
+    "sample": 1061923,
+    "source": "soft tread on rug",
+    "linear_gain": 0.034718,
+    "pan": 0.526
+  },
+  {
+    "frame": 532.1932,
+    "sample": 1062386,
+    "source": "soft tread on rug",
+    "linear_gain": 0.029514,
+    "pan": -0.526
+  },
+  {
+    "frame": 535,
+    "sample": 1068000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": 0.37
+  },
+  {
+    "frame": 535.41,
+    "sample": 1068820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": -0.37
+  },
+  {
+    "frame": 535.4516,
+    "sample": 1068903,
+    "source": "tread",
+    "linear_gain": 0.006737,
+    "pan": 0.5532
+  },
+  {
+    "frame": 535.6391,
+    "sample": 1069278,
+    "source": "tread",
+    "linear_gain": 0.00563,
+    "pan": -0.5532
+  },
+  {
+    "frame": 536.06,
+    "sample": 1070120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4326
+  },
+  {
+    "frame": 536.4616,
+    "sample": 1070923,
+    "source": "soft tread on rug",
+    "linear_gain": 0.03743,
+    "pan": 0.5532
+  },
+  {
+    "frame": 536.6491,
+    "sample": 1071298,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031278,
+    "pan": -0.5532
+  },
+  {
+    "frame": 539.9645,
+    "sample": 1077929,
+    "source": "tread",
+    "linear_gain": 0.005541,
+    "pan": 0.618
+  },
+  {
+    "frame": 540.138,
+    "sample": 1078276,
+    "source": "tread",
+    "linear_gain": 0.007299,
+    "pan": -0.618
+  },
+  {
+    "frame": 540.56,
+    "sample": 1079120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4742
+  },
+  {
+    "frame": 540.9745,
+    "sample": 1079949,
+    "source": "soft tread on rug",
+    "linear_gain": 0.030783,
+    "pan": 0.618
+  },
+  {
+    "frame": 541.108,
+    "sample": 1080216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.010008,
+    "pan": 0.123
+  },
+  {
+    "frame": 541.148,
+    "sample": 1080296,
+    "source": "soft tread on rug",
+    "linear_gain": 0.040553,
+    "pan": -0.618
+  },
+  {
+    "frame": 544.4898,
+    "sample": 1086980,
+    "source": "tread",
+    "linear_gain": 0.005712,
+    "pan": 0.6774
+  },
+  {
+    "frame": 544.6723,
+    "sample": 1087345,
+    "source": "tread",
+    "linear_gain": 0.006467,
+    "pan": -0.6774
+  },
+  {
+    "frame": 545.06,
+    "sample": 1088120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4846
+  },
+  {
+    "frame": 545.4998,
+    "sample": 1089000,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031733,
+    "pan": 0.6774
+  },
+  {
+    "frame": 545.6823,
+    "sample": 1089365,
+    "source": "soft tread on rug",
+    "linear_gain": 0.035927,
+    "pan": -0.6774
+  },
+  {
+    "frame": 548.9317,
+    "sample": 1095863,
+    "source": "tread",
+    "linear_gain": 0.007134,
+    "pan": 0.6924
+  },
+  {
+    "frame": 549.129,
+    "sample": 1096258,
+    "source": "tread",
+    "linear_gain": 0.005437,
+    "pan": -0.6924
+  },
+  {
+    "frame": 549.56,
+    "sample": 1097120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.457
+  },
+  {
+    "frame": 549.9417,
+    "sample": 1097883,
+    "source": "soft tread on rug",
+    "linear_gain": 0.039632,
+    "pan": 0.6924
+  },
+  {
+    "frame": 550,
+    "sample": 1098000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 550.139,
+    "sample": 1098278,
+    "source": "soft tread on rug",
+    "linear_gain": 0.030206,
+    "pan": -0.6924
+  },
+  {
+    "frame": 553.4874,
+    "sample": 1104975,
+    "source": "tread",
+    "linear_gain": 0.005844,
+    "pan": 0.6529
+  },
+  {
+    "frame": 553.6621,
+    "sample": 1105324,
+    "source": "tread",
+    "linear_gain": 0.006056,
+    "pan": -0.6529
+  },
+  {
+    "frame": 554.06,
+    "sample": 1106120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.4095
+  },
+  {
+    "frame": 554.4974,
+    "sample": 1106995,
+    "source": "soft tread on rug",
+    "linear_gain": 0.032466,
+    "pan": 0.6529
+  },
+  {
+    "frame": 554.608,
+    "sample": 1107216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.014076,
+    "pan": 0.123
+  },
+  {
+    "frame": 554.6721,
+    "sample": 1107344,
+    "source": "soft tread on rug",
+    "linear_gain": 0.033647,
+    "pan": -0.6529
+  },
+  {
+    "frame": 557.9425,
+    "sample": 1113885,
+    "source": "tread",
+    "linear_gain": 0.005548,
+    "pan": 0.5851
+  },
+  {
+    "frame": 558.1012,
+    "sample": 1114202,
+    "source": "tread",
+    "linear_gain": 0.006491,
+    "pan": -0.5851
+  },
+  {
+    "frame": 558.56,
+    "sample": 1115120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3736
+  },
+  {
+    "frame": 558.9525,
+    "sample": 1115905,
+    "source": "soft tread on rug",
+    "linear_gain": 0.030824,
+    "pan": 0.5851
+  },
+  {
+    "frame": 559.1112,
+    "sample": 1116222,
+    "source": "soft tread on rug",
+    "linear_gain": 0.036062,
+    "pan": -0.5851
+  },
+  {
+    "frame": 562.4864,
+    "sample": 1122973,
+    "source": "tread",
+    "linear_gain": 0.005103,
+    "pan": 0.5337
+  },
+  {
+    "frame": 562.6746,
+    "sample": 1123349,
+    "source": "tread",
+    "linear_gain": 0.006568,
+    "pan": -0.5337
+  },
+  {
+    "frame": 563.06,
+    "sample": 1124120,
+    "source": "sleeves",
+    "linear_gain": 0.0107,
+    "pan": 0.3729
+  },
+  {
+    "frame": 563.4964,
+    "sample": 1124993,
+    "source": "soft tread on rug",
+    "linear_gain": 0.028353,
+    "pan": 0.5337
+  },
+  {
+    "frame": 563.6846,
+    "sample": 1125369,
+    "source": "soft tread on rug",
+    "linear_gain": 0.036488,
+    "pan": -0.5337
+  },
+  {
+    "frame": 566,
+    "sample": 1130000,
+    "source": "glove and jacket",
+    "linear_gain": 0.0198,
+    "pan": -0.27
+  },
+  {
+    "frame": 566.41,
+    "sample": 1130820,
+    "source": "heavy shift",
+    "linear_gain": 0.021,
+    "pan": 0.27
+  },
+  {
+    "frame": 566.9762,
+    "sample": 1131952,
+    "source": "tread",
+    "linear_gain": 0.005626,
+    "pan": 0.5328
+  },
+  {
+    "frame": 567.1717,
+    "sample": 1132343,
+    "source": "tread",
+    "linear_gain": 0.006379,
+    "pan": -0.5328
+  },
+  {
+    "frame": 567.9862,
+    "sample": 1133972,
+    "source": "soft tread on rug",
+    "linear_gain": 0.031256,
+    "pan": 0.5328
+  },
+  {
+    "frame": 568.108,
+    "sample": 1134216,
+    "source": "loose ceramic lid",
+    "linear_gain": 0.011015,
+    "pan": 0.123
+  },
+  {
+    "frame": 568.1817,
+    "sample": 1134363,
+    "source": "soft tread on rug",
+    "linear_gain": 0.035439,
+    "pan": -0.5328
+  },
+  {
+    "frame": 574,
+    "sample": 1146000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 577,
+    "sample": 1152000,
+    "source": "lower",
+    "linear_gain": 0.032,
+    "pan": 0.129
+  },
+  {
+    "frame": 588,
+    "sample": 1174000,
+    "source": "all feet down",
+    "linear_gain": 0.205,
+    "pan": -0.011
+  },
+  {
+    "frame": 588.22,
+    "sample": 1174440,
+    "source": "tureen",
+    "linear_gain": 0.14,
+    "pan": -0.056
+  },
+  {
+    "frame": 592.39,
+    "sample": 1182780,
+    "source": "lid lands",
+    "linear_gain": 0.067,
+    "pan": 0.123
+  },
+  {
+    "frame": 594,
+    "sample": 1186000,
+    "source": "release",
+    "linear_gain": 0.014,
+    "pan": -0.363
+  },
+  {
+    "frame": 595.21,
+    "sample": 1188420,
+    "source": "lid settles",
+    "linear_gain": 0.026,
+    "pan": 0.073
+  },
+  {
+    "frame": 598,
+    "sample": 1194000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 602.221,
+    "sample": 1202442,
+    "source": "spring",
+    "linear_gain": 0.089,
+    "pan": 0.05
+  },
+  {
+    "frame": 602.531,
+    "sample": 1203062,
+    "source": "clockwork deploy",
+    "linear_gain": 0.043,
+    "pan": -0.152
+  },
+  {
+    "frame": 604.9088,
+    "sample": 1207818,
+    "source": "bubbles",
+    "linear_gain": 0.018436,
+    "pan": -0.4191
+  },
+  {
+    "frame": 606.0696,
+    "sample": 1210139,
+    "source": "bubbles",
+    "linear_gain": 0.023423,
+    "pan": -0.2495
+  },
+  {
+    "frame": 606.3658,
+    "sample": 1210732,
+    "source": "bubbles",
+    "linear_gain": 0.021722,
+    "pan": 0.0112
+  },
+  {
+    "frame": 609.3906,
+    "sample": 1216781,
+    "source": "bubbles",
+    "linear_gain": 0.031585,
+    "pan": -0.4892
+  },
+  {
+    "frame": 609.7197,
+    "sample": 1217439,
+    "source": "bubbles",
+    "linear_gain": 0.017371,
+    "pan": 0.3249
+  },
+  {
+    "frame": 610.3625,
+    "sample": 1218725,
+    "source": "bubbles",
+    "linear_gain": 0.017755,
+    "pan": 0.2736
+  },
+  {
+    "frame": 610.8712,
+    "sample": 1219742,
+    "source": "bubbles",
+    "linear_gain": 0.024621,
+    "pan": -0.348
+  },
+  {
+    "frame": 611.1138,
+    "sample": 1220228,
+    "source": "bubbles",
+    "linear_gain": 0.031077,
+    "pan": 0.1873
+  },
+  {
+    "frame": 612.2767,
+    "sample": 1222553,
+    "source": "bubbles",
+    "linear_gain": 0.020794,
+    "pan": -0.175
+  },
+  {
+    "frame": 613.791,
+    "sample": 1225582,
+    "source": "bubbles",
+    "linear_gain": 0.024277,
+    "pan": -0.4844
+  },
+  {
+    "frame": 614.2951,
+    "sample": 1226590,
+    "source": "bubbles",
+    "linear_gain": 0.022539,
+    "pan": -0.3055
+  },
+  {
+    "frame": 614.9495,
+    "sample": 1227899,
+    "source": "bubbles",
+    "linear_gain": 0.014523,
+    "pan": -0.2327
+  },
+  {
+    "frame": 615.7978,
+    "sample": 1229596,
+    "source": "bubbles",
+    "linear_gain": 0.015106,
+    "pan": 0.2251
+  },
+  {
+    "frame": 617.3745,
+    "sample": 1232749,
+    "source": "bubbles",
+    "linear_gain": 0.026431,
+    "pan": 0.1368
+  },
+  {
+    "frame": 617.5379,
+    "sample": 1233076,
+    "source": "bubbles",
+    "linear_gain": 0.029025,
+    "pan": 0.2288
+  },
+  {
+    "frame": 617.6368,
+    "sample": 1233274,
+    "source": "bubbles",
+    "linear_gain": 0.015781,
+    "pan": -0.4201
+  },
+  {
+    "frame": 619.2138,
+    "sample": 1236428,
+    "source": "bubbles",
+    "linear_gain": 0.020396,
+    "pan": -0.16
+  },
+  {
+    "frame": 619.6442,
+    "sample": 1237288,
+    "source": "bubbles",
+    "linear_gain": 0.010642,
+    "pan": -0.4738
+  },
+  {
+    "frame": 619.6618,
+    "sample": 1237324,
+    "source": "bubbles",
+    "linear_gain": 0.013783,
+    "pan": 0.2629
+  },
+  {
+    "frame": 619.9939,
+    "sample": 1237988,
+    "source": "bubbles",
+    "linear_gain": 0.01589,
+    "pan": -0.3184
+  },
+  {
+    "frame": 620.4271,
+    "sample": 1238854,
+    "source": "bubbles",
+    "linear_gain": 0.013951,
+    "pan": -0.0041
+  },
+  {
+    "frame": 621.32,
+    "sample": 1240640,
+    "source": "top star catch",
+    "linear_gain": 0.047,
+    "pan": 0.09
+  },
+  {
+    "frame": 622,
+    "sample": 1242000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  },
+  {
+    "frame": 622.3825,
+    "sample": 1242765,
+    "source": "bubbles",
+    "linear_gain": 0.029075,
+    "pan": -0.5127
+  },
+  {
+    "frame": 622.5411,
+    "sample": 1243082,
+    "source": "bubbles",
+    "linear_gain": 0.02681,
+    "pan": 0.4508
+  },
+  {
+    "frame": 622.6925,
+    "sample": 1243385,
+    "source": "bubbles",
+    "linear_gain": 0.023884,
+    "pan": 0.2758
+  },
+  {
+    "frame": 623.0343,
+    "sample": 1244069,
+    "source": "bubbles",
+    "linear_gain": 0.013994,
+    "pan": -0.5225
+  },
+  {
+    "frame": 624.4091,
+    "sample": 1246818,
+    "source": "bubbles",
+    "linear_gain": 0.031452,
+    "pan": 0.2113
+  },
+  {
+    "frame": 624.5588,
+    "sample": 1247118,
+    "source": "bubbles",
+    "linear_gain": 0.021384,
+    "pan": 0.0481
+  },
+  {
+    "frame": 624.6442,
+    "sample": 1247288,
+    "source": "bubbles",
+    "linear_gain": 0.030568,
+    "pan": 0.447
+  },
+  {
+    "frame": 624.88,
+    "sample": 1247760,
+    "source": "salute",
+    "linear_gain": 0.018,
+    "pan": -0.28
+  },
+  {
+    "frame": 627.3434,
+    "sample": 1252687,
+    "source": "bubbles",
+    "linear_gain": 0.026835,
+    "pan": -0.5001
+  },
+  {
+    "frame": 628.021,
+    "sample": 1254042,
+    "source": "bubbles",
+    "linear_gain": 0.03187,
+    "pan": 0.1703
+  },
+  {
+    "frame": 630.585,
+    "sample": 1259170,
+    "source": "bubbles",
+    "linear_gain": 0.01283,
+    "pan": -0.224
+  },
+  {
+    "frame": 630.6782,
+    "sample": 1259356,
+    "source": "bubbles",
+    "linear_gain": 0.011486,
+    "pan": 0.2897
+  },
+  {
+    "frame": 631.8664,
+    "sample": 1261733,
+    "source": "bubbles",
+    "linear_gain": 0.024122,
+    "pan": -0.3507
+  },
+  {
+    "frame": 646,
+    "sample": 1290000,
+    "source": "clock escapement",
+    "linear_gain": 0.0058,
+    "pan": 0.19
+  }
+]

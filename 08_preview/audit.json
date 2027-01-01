@@ -1,0 +1,75 @@
+{
+  "application": "4.5.18 LTS",
+  "objects": 1608,
+  "materials": 50,
+  "meshes": 1439,
+  "actions": 62,
+  "bones": [
+    27,
+    27
+  ],
+  "cameras": {
+    "1": "CAM | SH01 | Silver service",
+    "51": "CAM | SH02 | Both rails knock",
+    "100": "CAM | SH03 | Try again",
+    "133": "CAM | SH04 | Make room",
+    "193": "CAM | SH05 | Turn together",
+    "283": "CAM | SH06 | Backwards first",
+    "345": "CAM | SH07 | Mind the tail",
+    "425": "CAM | SH08 | Into the salon",
+    "521": "CAM | SH09 | Down on three",
+    "589": "CAM | SH10 | A little spray"
+  },
+  "camera_path_metres": {
+    "1": 1.9049,
+    "51": 1.7436,
+    "100": 0.3202,
+    "133": 3.6055,
+    "193": 1.6296,
+    "283": 4.4453,
+    "345": 1.7253,
+    "425": 3.8283,
+    "521": 2.7588,
+    "589": 1.9357
+  },
+  "grip_samples": 2356,
+  "grip_max_m": 1.966049969490843e-06,
+  "limb_samples": 10368,
+  "limb_max_m": 1.2839233415447482e-06,
+  "planted_samples": 4584,
+  "plant_drift_m": 2.4597073604400433e-06,
+  "door_opening_m": 1.1200000047683716,
+  "front_contact_frames": [
+    81,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128
+  ],
+  "centre_crossings": {
+    "Pier": 307,
+    "Whale": 356,
+    "Plum": 406
+  },
+  "y_range_m": [
+    -4.40500020980835,
+    2.444999933242798
+  ],
+  "release_gap_F614_on_m": 0.1811876355400454,
+  "ship_path_m": 6.385500133037567,
+  "bell_swing_rad": 0.5944860875606537,
+  "touchdown_frame": 588,
+  "external_dependencies": []
+}

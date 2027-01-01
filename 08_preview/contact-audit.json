@@ -1,0 +1,27 @@
+{
+  "objects": 1512,
+  "components": [
+    159,
+    231,
+    1122
+  ],
+  "frames": 648,
+  "pairs": 307352232,
+  "narrow": 74558,
+  "intersections": {},
+  "grip_samples": 2356,
+  "max_grasp_error_m": 2.0018643884356814e-06,
+  "min_lower_point_m": 0.7149999588727951,
+  "gate_side_clearance_lower_bound_m": [
+    0.10208498920863252,
+    331,
+    "Bumper 1 1"
+  ],
+  "frames_table_height": [
+    588,
+    589,
+    590,
+    591,
+    592
+  ]
+}
